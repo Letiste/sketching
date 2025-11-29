@@ -4,6 +4,7 @@ import '../eventStreams/focus_event.dart';
 import '../eventStreams/translation_event.dart';
 import '../eventStreams/zoom_event.dart';
 
+// Hello
 class FocusController {
 
   static void instance = FocusController._privateController();
